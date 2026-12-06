@@ -395,7 +395,3 @@ and the C4 head at 168 px. Two known rough edges: the selftest's cascade check i
 when toy timings come out non-monotone, and `obsgap`'s criterion (iii) is stricter in the
 code than in its docstring.
 
-## Paper
-
-Write-up in `paper/` (TMLR format): *Different Images Need Different Resources, and We Could
-Not Predict Which.*
